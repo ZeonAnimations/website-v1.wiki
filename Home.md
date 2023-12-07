@@ -19,9 +19,10 @@
 
 * The JavaScript file (script.js) now includes smooth scrolling for anchor links and a mobile menu toggle.
 
-*I added a custom font (Roboto) for a modern and clean look. Make sure to include this font or choose another one according to your preference.
+* I added a custom font (Roboto) for a modern and clean look. Make sure to include this font or choose another one according to your preference.
 
-* The navigation bar (menu-bar) has been updated for a modern appearance. The mobile menu toggle is now visible, and the menu items are horizontally aligned.
+* The navigation bar (menu-bar) has been updated for a modern appearance. The mobile menu toggle is now visible, and the menu items are horizontally 
+  aligned.
 
 * The project sections have a subtle box-shadow on hover for a modern interactive feel.
 
