@@ -27,3 +27,15 @@
 * The project sections have a subtle box-shadow on hover for a modern interactive feel.
 
 * Adjusted colors and added transitions for a smoother user experience.
+
+* I used the rgba notation to set background colors with an alpha value for transparency.
+
+* Added the backdrop-filter property to blur the background behind the translucent elements.
+
+* Adjusted the project panel styles for a translucent background.
+
+* Removed custom background and added solid color
+
+* fixed font color in the body
+
+* polished the UI
