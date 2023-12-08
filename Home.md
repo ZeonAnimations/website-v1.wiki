@@ -1,7 +1,7 @@
 # Welcome to the website-v1 wiki!
 
-## # Updates!!
-### ## In this update:
+## Updates!! (07/12/2023)
+### In this update:
 
 * I added the Font Awesome CDN in the <head> section to use the social media icons.
 
@@ -39,3 +39,13 @@
 * fixed font color in the body
 
 * polished the UI
+
+## Update!! (08/12/2023)
+
+* fixed and added some design to the sub-pages
+
+* added linktree
+
+* fixed the social media logos
+
+* added some spaces in the home page
